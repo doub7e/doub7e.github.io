@@ -53,10 +53,15 @@
       "name": "Ubiquant | IQuestLab — Foundation Team",
       "location": "Beijing, China",
       "url": "https://iquestlab.github.io/",
-      "position": "Research Intern — LLM Pretraining",
+      "position": "Research Engineer Intern",
       "startDate": "2026-05",
-      "endDate": "Present",
-      "summary": "Built and evaluated gradient-based data selection methods for targeted capabilities in continued pretraining. Also worked on corpus analysis, cluster-level data curation, and semantic deduplication."
+      "endDate": "2026-10",
+      "summary": "<a href=\"https://www.alphaxiv.org/abs/2610.30949/\">IQuest-Q1 Technical Report</a>",
+      "highlights": [
+        "Analyzed pretraining corpus quality and diversity through embedding-based clustering of billion-scale documents; designed cluster-level sampling and filtering strategies and evaluated their impact through model training experiments.",
+        "Built a scalable gradient-based attribution pipeline for capability-targeted training data selection; validated retrieved examples through continued pretraining, improving mathematics, reasoning, and agentic capabilities.",
+        "Developed embedding-based semantic deduplication of code data; evaluated various strategies by proxy training runs."
+      ]
     },
     {
       "name": "Oracle Labs",
