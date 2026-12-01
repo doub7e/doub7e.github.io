@@ -122,19 +122,16 @@
       "endDate": "2025-09"
     },
     {
-      "name": "LLM Development from Scratch",
+      "name": "Self-Generated Data Curation via Reliable Seeds",
       "location": "EPFL",
-      "summary": "Collaborative project with 25 PhD students to build a large language model from scratch. Engineered the pre-training pipeline, including environment setup and investigating optimal data mixing recipes for the training corpus. Implemented and validated the evaluation suite by reproducing the SmolLM2 benchmark to establish a robust performance baseline.",
-      "startDate": "2025-03",
-      "endDate": "2025-07"
-    },
-    {
-      "name": "Enhancing Text-to-Image Generation with Reliable Random Seeds",
-      "location": "EPFL",
-      "summary": "Identified the significant role of initial noise in text-to-image inconsistencies for diffusion models. Proposed a method that identifies reliable random seeds to improve text-to-image generation, leveraging reliable seeds to synthesize high-quality data for fine-tuning diffusion models.",
+      "url": "https://arxiv.org/abs/2411.18810",
       "note": "ICLR 2025\nSpotlight",
       "startDate": "2024-01",
-      "endDate": "2024-10"
+      "endDate": "2024-10",
+      "highlights": [
+        "Exploited initial-noise behavior via VLM-guided seed mining to synthesize training data without annotation.",
+        "Fine-tuned diffusion models on this self-generated data to improve text-to-image compositional reliability."
+      ]
     },
     {
       "name": "Controlling the Fidelity and Diversity of Deep Generative Models",
