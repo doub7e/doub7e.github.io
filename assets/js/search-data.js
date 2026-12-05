@@ -30,15 +30,15 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
-        },{id: "post-efficient-influence-functions-for-llms",
+        },{id: "post-which-training-examples-taught-the-model-that-scaling-influence-functions-with-lorif",
         
-          title: "Efficient Influence Functions for LLMs",
+          title: "Which training examples taught the model that? Scaling influence functions with LoRIF",
         
-        description: "We propose a method for efficiently scaling up influence functions for LLMs of 100B parameters.",
+        description: "Influence functions trace a model&#39;s behavior back to its training data, but at LLM scale they need terabytes of disk. LoRIF uses low-rank structure to cut storage and query time by up to 20×.",
         section: "Posts",
         handler: () => {
           
-            window.location.href = "/blog/2025/efficient-influence-function-for-llms/";
+            window.location.href = "/blog/2026/lorif/";
           
         },
       },{id: "books-the-godfather",
